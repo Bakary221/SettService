@@ -1,0 +1,702 @@
+{
+  "clients": [
+    {
+      "id": "1",
+      "phone": "+221775123456",
+      "name": "Awa Diop Updated",
+      "addresses": [
+        {
+          "id": 1,
+          "label": "Maison principale",
+          "lat": 14.7034,
+          "lng": -17.44406,
+          "details": "Derklé, impasse X, porte bleue"
+        },
+        {
+          "id": 2,
+          "label": "Bureau",
+          "lat": 14.6937,
+          "lng": -17.438,
+          "details": "Plateau, Immeuble Kébé, 5ème étage"
+        }
+      ],
+      "createdAt": "2025-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "phone": "+221781234567",
+      "name": "Ibrahima Ndiaye",
+      "addresses": [
+        {
+          "id": 1,
+          "label": "Appartement",
+          "lat": 14.7256,
+          "lng": -17.456,
+          "details": "Almadies, Résidence Océan, Apt 12"
+        }
+      ],
+      "createdAt": "2025-12-05T10:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "phone": "+221777777777",
+      "addresses": [],
+      "createdAt": "2025-12-18T14:24:03.987Z"
+    }
+  ],
+  "otps": [
+    {
+      "id": "1",
+      "phone": "+221775123456",
+      "code": "1234",
+      "expiresAt": "2025-12-08T12:00:00.000Z",
+      "used": false
+    },
+    {
+      "id": "2",
+      "phone": "+221781234567",
+      "code": "5678",
+      "expiresAt": "2025-12-08T12:00:00.000Z",
+      "used": false
+    },
+    {
+      "id": "3",
+      "phone": "+221777777777",
+      "code": "7497",
+      "expiresAt": "2025-12-18T14:28:54.421Z",
+      "used": true
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "title": "Nettoyage Maison - Studio",
+      "category": "maison",
+      "description": "Balayage & lavage complet, dépoussiérage, lavage vitres, salle de bain, cuisine. Idéal pour petits espaces.",
+      "basePrice": 25000,
+      "durationMinutes": 120,
+      "images": [],
+      "tags": [
+        "populaire",
+        "recommandé"
+      ],
+      "options": [
+        {
+          "id": "desinf",
+          "name": "Désinfection complète",
+          "price": 15000
+        },
+        {
+          "id": "moquette",
+          "name": "Lavage moquettes/tapis",
+          "price": 10000
+        },
+        {
+          "id": "vitres-ext",
+          "name": "Vitres extérieures",
+          "price": 5000
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Nettoyage Maison - Moyenne",
+      "category": "maison",
+      "description": "Nettoyage complet : balayage, lavage, dépoussiérage, vitres, salles de bain, cuisine, murs et meubles. Pour maisons moyennes.",
+      "basePrice": 50000,
+      "durationMinutes": 180,
+      "images": [],
+      "tags": [
+        "populaire"
+      ],
+      "options": [
+        {
+          "id": "desinf",
+          "name": "Désinfection profonde",
+          "price": 40000
+        },
+        {
+          "id": "murs-meubles",
+          "name": "Murs, meubles, sols complets",
+          "price": 50000
+        },
+        {
+          "id": "moquette",
+          "name": "Feuilles/moquettes",
+          "price": 10000
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Nettoyage Maison - Grande",
+      "category": "maison",
+      "description": "Service premium pour grandes maisons : nettoyage complet de toutes les pièces, désinfection, murs, meubles, sols, surfaces.",
+      "basePrice": 110000,
+      "durationMinutes": 300,
+      "images": [],
+      "tags": [
+        "premium"
+      ],
+      "options": [
+        {
+          "id": "desinf-complete",
+          "name": "Désinfection complète",
+          "price": 40000
+        },
+        {
+          "id": "murs-complet",
+          "name": "Murs, meubles, sols, surfaces",
+          "price": 50000
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Nettoyage Après Déménagement - Petit",
+      "category": "maison",
+      "description": "Nettoyage complet avant/après départ : ramassage déchets, désinfection profonde, placards, tiroirs, sols, vitres, cuisine et salle de bain.",
+      "basePrice": 32500,
+      "durationMinutes": 150,
+      "images": [],
+      "tags": [
+        "recommandé"
+      ],
+      "options": [
+        {
+          "id": "decapage",
+          "name": "Décapage zones difficiles",
+          "price": 7500
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Nettoyage Après Déménagement - Moyen",
+      "category": "maison",
+      "description": "Service complet pour espaces moyens : nettoyage en profondeur, désinfection, ramassage déchets, placards, sols, vitres.",
+      "basePrice": 55000,
+      "durationMinutes": 210,
+      "images": [],
+      "tags": [
+        "populaire"
+      ],
+      "options": [
+        {
+          "id": "decapage",
+          "name": "Décapage zones difficiles",
+          "price": 15000
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Nettoyage Après Déménagement - Grand",
+      "category": "maison",
+      "description": "Nettoyage premium pour grands espaces : désinfection complète, ramassage déchets, tous placards, sols, vitres, cuisine et salles de bain.",
+      "basePrice": 110000,
+      "durationMinutes": 300,
+      "images": [],
+      "tags": [
+        "premium"
+      ],
+      "options": [
+        {
+          "id": "decapage-complet",
+          "name": "Décapage complet zones difficiles",
+          "price": 40000
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Nettoyage Après Construction",
+      "category": "maison",
+      "description": "Nettoyage spécialisé après travaux : ramassage déchets, poussières, placards, tiroirs, sols, vitres, cuisine et salle de bain.",
+      "basePrice": 17500,
+      "durationMinutes": 180,
+      "images": [],
+      "tags": [
+        "spécialisé"
+      ],
+      "options": [
+        {
+          "id": "decapage",
+          "name": "Décapage zones difficiles",
+          "price": 7500
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Lavage Voiture - Petit Véhicule",
+      "category": "voiture",
+      "description": "Lavage extérieur complet, nettoyage intérieur, aspirateur, vitres. Pour petites voitures et citadines.",
+      "basePrice": 5000,
+      "durationMinutes": 45,
+      "images": [],
+      "tags": [
+        "rapide",
+        "populaire"
+      ],
+      "options": [
+        {
+          "id": "siege-cuir",
+          "name": "Traitement sièges cuir",
+          "price": 3000
+        },
+        {
+          "id": "polish",
+          "name": "Polissage carrosserie",
+          "price": 5000
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Lavage Voiture - Moyen Véhicule",
+      "category": "voiture",
+      "description": "Lavage complet extérieur et intérieur, aspirateur profond, nettoyage vitres, tableau de bord. Pour berlines et SUV.",
+      "basePrice": 10000,
+      "durationMinutes": 60,
+      "images": [],
+      "tags": [
+        "populaire"
+      ],
+      "options": [
+        {
+          "id": "siege-cuir",
+          "name": "Traitement sièges cuir",
+          "price": 5000
+        },
+        {
+          "id": "polish",
+          "name": "Polissage carrosserie",
+          "price": 8000
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Lavage Voiture - Grand Véhicule",
+      "category": "voiture",
+      "description": "Service premium pour grands véhicules : lavage complet, nettoyage intérieur profond, aspirateur, vitres, jantes. Pour 4x4 et minibus.",
+      "basePrice": 15000,
+      "durationMinutes": 90,
+      "images": [],
+      "tags": [
+        "premium"
+      ],
+      "options": [
+        {
+          "id": "siege-cuir",
+          "name": "Traitement sièges cuir",
+          "price": 7000
+        },
+        {
+          "id": "polish-premium",
+          "name": "Polissage premium",
+          "price": 10000
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Nettoyage Chaussures - Sneakers",
+      "category": "autres",
+      "description": "Nettoyage professionnel de vos sneakers : lavage, détachage, séchage. Redonnez vie à vos baskets préférées.",
+      "basePrice": 1500,
+      "durationMinutes": 30,
+      "images": [],
+      "tags": [
+        "rapide"
+      ],
+      "options": [
+        {
+          "id": "protection",
+          "name": "Traitement protection",
+          "price": 1000
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Nettoyage Chaussures - Cuir",
+      "category": "autres",
+      "description": "Nettoyage et réfection de chaussures en cuir : nettoyage, cirage, traitement. Pour chaussures de ville et sandales.",
+      "basePrice": 2500,
+      "durationMinutes": 45,
+      "images": [],
+      "tags": [
+        "spécialisé"
+      ],
+      "options": [
+        {
+          "id": "refection",
+          "name": "Réfection complète",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Nettoyage Après Événement",
+      "category": "evenement",
+      "description": "Remise en état complète après fête, cérémonie ou réunion : ramassage déchets, lavage sol, désinfection, vitres, surfaces, vaisselle.",
+      "basePrice": 60000,
+      "durationMinutes": 240,
+      "images": [],
+      "tags": [
+        "événement",
+        "populaire"
+      ],
+      "options": [
+        {
+          "id": "urgence",
+          "name": "Intervention urgente (<24h)",
+          "price": 10000
+        },
+        {
+          "id": "vaisselle-extra",
+          "name": "Vaisselle supplémentaire",
+          "price": 15000
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Nettoyage Garage",
+      "category": "professionnel",
+      "description": "Nettoyage complet de votre garage : balayage, lavage sol, rangement, désinfection. Tarif fixe.",
+      "basePrice": 10000,
+      "durationMinutes": 90,
+      "images": [],
+      "tags": [
+        "fixe"
+      ],
+      "options": [
+        {
+          "id": "rangement",
+          "name": "Rangement et organisation",
+          "price": 5000
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Nettoyage Park/Terrain/Champ",
+      "category": "professionnel",
+      "description": "Nettoyage d'espaces extérieurs : ramassage déchets, balayage, entretien. Tarif au mètre carré.",
+      "basePrice": 1000,
+      "priceUnit": "par m²",
+      "durationMinutes": 60,
+      "images": [],
+      "tags": [
+        "sur-mesure"
+      ],
+      "options": [
+        {
+          "id": "desherbage",
+          "name": "Désherbage",
+          "price": 500
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Nettoyage Bureau/Commerce",
+      "category": "professionnel",
+      "description": "Nettoyage professionnel pour bureaux et espaces commerciaux : sols, sanitaires, poubelles, surfaces de travail, vitres.",
+      "basePrice": 35000,
+      "durationMinutes": 150,
+      "images": [],
+      "tags": [
+        "professionnel",
+        "populaire"
+      ],
+      "options": [
+        {
+          "id": "vitrines",
+          "name": "Nettoyage vitrines",
+          "price": 10000
+        },
+        {
+          "id": "moquette-pro",
+          "name": "Shampooing moquette",
+          "price": 15000
+        },
+        {
+          "id": "desinfection-pro",
+          "name": "Désinfection professionnelle",
+          "price": 20000
+        }
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "clientId": "1",
+      "serviceId": "1",
+      "options": [
+        "desinf"
+      ],
+      "address": {
+        "lat": 14.7034,
+        "lng": -17.44406,
+        "details": "Derklé, impasse X, porte bleue"
+      },
+      "scheduledAt": "2025-12-10T10:00:00.000Z",
+      "status": "accepted",
+      "price": 40000,
+      "paymentStatus": "pending",
+      "paymentMethod": "orangemoney",
+      "agentId": "1",
+      "createdAt": "2025-12-07T14:30:00.000Z",
+      "notes": "Sonner 2 fois"
+    },
+    {
+      "id": "2",
+      "clientId": "2",
+      "serviceId": "9",
+      "options": [],
+      "address": {
+        "lat": 14.7256,
+        "lng": -17.456,
+        "details": "Almadies, parking résidence"
+      },
+      "scheduledAt": "2025-12-09T08:00:00.000Z",
+      "status": "completed",
+      "price": 10000,
+      "paymentStatus": "paid",
+      "paymentMethod": "wave",
+      "agentId": "2",
+      "createdAt": "2025-12-06T09:00:00.000Z",
+      "notes": ""
+    },
+    {
+      "id": "3",
+      "clientId": "1",
+      "serviceId": "8",
+      "options": [
+        "siege-cuir"
+      ],
+      "address": {
+        "lat": 14.6937,
+        "lng": -17.438,
+        "details": "Plateau, parking Kébé"
+      },
+      "scheduledAt": "2025-12-12T14:00:00.000Z",
+      "status": "en_route",
+      "price": 8000,
+      "paymentStatus": "pending",
+      "paymentMethod": "cash",
+      "agentId": null,
+      "createdAt": "2025-12-08T11:00:00.000Z",
+      "notes": "Voiture grise Peugeot 308"
+    },
+    {
+      "id": "c670",
+      "clientId": "1",
+      "serviceId": "1",
+      "options": [],
+      "address": {
+        "lat": 14.6937,
+        "lng": -17.44406,
+        "details": "Test Address"
+      },
+      "scheduledAt": "2025-12-15T10:00:00.000Z",
+      "status": "accepted",
+      "price": 25000,
+      "paymentStatus": "paid",
+      "paymentMethod": "cash",
+      "agentId": "1",
+      "createdAt": "2025-12-11T10:00:00.000Z",
+      "notes": "Test booking"
+    },
+    {
+      "id": "f53b",
+      "clientId": "1",
+      "serviceId": "1",
+      "options": [],
+      "address": {
+        "lat": 14.6937,
+        "lng": -17.44406,
+        "details": "Test Address 2"
+      },
+      "scheduledAt": "2025-12-20T10:00:00.000Z",
+      "status": "pending",
+      "price": 25000,
+      "paymentStatus": "pending",
+      "paymentMethod": "cash",
+      "agentId": null,
+      "createdAt": "2025-12-11T10:00:00.000Z",
+      "notes": "Test booking 2"
+    }
+  ],
+  "agents": [
+    {
+      "id": "1",
+      "name": "Mamadou Diallo",
+      "phone": "+221776111222",
+      "vehicle": "Moto",
+      "status": "busy",
+      "currentLocation": {
+        "lat": 14.6937,
+        "lng": -17.44406
+      },
+      "rating": 4.8,
+      "completedJobs": 127
+    },
+    {
+      "id": "2",
+      "name": "Fatou Sow",
+      "phone": "+221777222333",
+      "vehicle": "Scooter",
+      "status": "busy",
+      "currentLocation": {
+        "lat": 14.7256,
+        "lng": -17.456
+      },
+      "rating": 4.9,
+      "completedJobs": 98
+    },
+    {
+      "id": "3",
+      "name": "Ousmane Ba",
+      "phone": "+221778333444",
+      "vehicle": "Voiture",
+      "status": "available",
+      "currentLocation": {
+        "lat": 14.68,
+        "lng": -17.43
+      },
+      "rating": 4.7,
+      "completedJobs": 156
+    }
+  ],
+  "payments": [
+    {
+      "id": "1",
+      "bookingId": "2",
+      "method": "wave",
+      "amount": 10000,
+      "status": "success",
+      "transactionRef": "WAVE-2025120601234",
+      "createdAt": "2025-12-06T09:05:00.000Z"
+    },
+    {
+      "id": "7709",
+      "bookingId": "c670",
+      "method": "cash",
+      "amount": 25000,
+      "status": "success",
+      "transactionRef": "CASH-123456",
+      "createdAt": "2025-12-11T10:00:00.000Z"
+    }
+  ],
+  "settings": [
+    {
+      "id": "1",
+      "key": "service_zones",
+      "value": [
+        "Dakar",
+        "Thiès",
+        "Mbour",
+        "Rufisque",
+        "Saint-Louis"
+      ]
+    },
+    {
+      "id": "2",
+      "key": "business_hours",
+      "value": {
+        "start": "07:00",
+        "end": "19:00"
+      }
+    },
+    {
+      "id": "3",
+      "key": "min_booking_buffer_hours",
+      "value": 2
+    },
+    {
+      "id": "4",
+      "key": "payment_methods",
+      "value": [
+        "orangemoney",
+        "wave",
+        "cash"
+      ]
+    },
+    {
+      "id": "5",
+      "key": "promo_first_booking",
+      "value": 10
+    }
+  ],
+  "admins": [
+    {
+      "id": "1",
+      "email": "admin@sett.sn",
+      "passwordHash": "test123",
+      "name": "Admin Sett"
+    },
+    {
+      "id": "b9cd",
+      "email": "admin@sett.sn",
+      "passwordHash": "test123",
+      "name": "Admin Sett"
+    }
+  ],
+  "promotions": [
+    {
+      "id": "1",
+      "title": "Première Réservation",
+      "description": "Réduction spéciale pour votre premier service",
+      "discount": "-10%",
+      "image": "/api/placeholder/400/200",
+      "buttonText": "Profiter de l'offre",
+      "buttonLink": "/services",
+      "badge": "🎉 Nouveau Client",
+      "gradient": "from-primary to-primary-dark",
+      "active": true
+    },
+    {
+      "id": "2",
+      "title": "Nettoyage Maison",
+      "description": "Offre exceptionnelle sur le nettoyage complet",
+      "discount": "-15%",
+      "image": "/api/placeholder/400/200",
+      "buttonText": "Voir les maisons",
+      "buttonLink": "/services?category=maison",
+      "badge": "🏠 Maison",
+      "gradient": "from-info to-info-dark",
+      "active": true
+    },
+    {
+      "id": "3",
+      "title": "Lavage Voiture",
+      "description": "Service premium pour votre véhicule",
+      "discount": "-20%",
+      "image": "/api/placeholder/400/200",
+      "buttonText": "Laver ma voiture",
+      "buttonLink": "/services?category=voiture",
+      "badge": "🚗 Voiture",
+      "gradient": "from-success to-success-dark",
+      "active": true
+    },
+    {
+      "id": "4",
+      "title": "Événements",
+      "description": "Remise en état après vos fêtes",
+      "discount": "-25%",
+      "image": "/api/placeholder/400/200",
+      "buttonText": "Service événement",
+      "buttonLink": "/services?category=evenement",
+      "badge": "🎊 Événement",
+      "gradient": "from-warning to-warning-dark",
+      "active": true
+    }
+  ]
+}
